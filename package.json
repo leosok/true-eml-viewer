@@ -1,0 +1,48 @@
+{
+  "name": "true-eml-viewer",
+  "displayName": "True EML Viewer",
+  "description": "Render .eml files with full HTML body and clickable attachments",
+  "version": "0.2.0",
+  "publisher": "leosok",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/leosok/true-eml-viewer"
+  },
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [],
+  "main": "./out/extension.js",
+  "contributes": {
+    "customEditors": [
+      {
+        "viewType": "cursorTrueEml.emlViewer",
+        "displayName": "EML Viewer",
+        "selector": [
+          {
+            "filenamePattern": "*.eml"
+          }
+        ],
+        "priority": "default"
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "package": "vsce package"
+  },
+  "devDependencies": {
+    "@types/mailparser": "^3.4.6",
+    "@types/node": "^20.0.0",
+    "@types/vscode": "^1.80.0",
+    "typescript": "^5.4.0"
+  },
+  "dependencies": {
+    "mailparser": "^3.7.1"
+  }
+}
