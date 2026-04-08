@@ -2,13 +2,14 @@
   "name": "true-eml-viewer",
   "displayName": "True EML Viewer",
   "description": "Render .eml files with full HTML body and clickable attachments",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "publisher": "leosok",
   "repository": {
     "type": "git",
     "url": "https://github.com/leosok/true-eml-viewer"
   },
   "license": "MIT",
+  "icon": "icon.png",
   "engines": {
     "vscode": "^1.80.0"
   },
